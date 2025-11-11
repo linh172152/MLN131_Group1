@@ -1,0 +1,20 @@
+{
+  "name": "mln131-group1-family-issues",
+  "id": "mln131-g1-2024",
+  "description": "Website môn học MLN131 - Nhóm 1: Vấn đề gia đình trong thời kỳ quá độ lên CNXH",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1"
+  }
+}
